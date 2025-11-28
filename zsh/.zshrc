@@ -100,7 +100,8 @@ export LANG=en_US.UTF-8
 export EDITOR='nvim'
 # fi
 
-bindkey -e
+bindkey -v
+bindkey '^ ' autosuggest-accept
 # Compilation flags
 # export ARCHFLAGS="-arch x86_64"
 
@@ -110,7 +111,9 @@ bindkey -e
 # For a full list of active aliases, run `alias`.
 #
 # Example aliases
-# alias zshconfig="mate ~/.zshrc"
+alias zshconfig="nvim ~/.zshrc"
+alias vim="nvim"
+alias vi="nvim"
 # alias ohmyzsh="mate ~/.oh-my-zsh"
 
 source ~/.dotfiles/powerlevel10k/powerlevel10k.zsh-theme
@@ -120,8 +123,6 @@ source ~/.dotfiles/powerlevel10k/powerlevel10k.zsh-theme
 
 alias lc='colorls -lA --sd --dark'
 alias ls='colorls --sd --dark'
-
-
 
 
 export NVM_DIR="$HOME/.nvm"
