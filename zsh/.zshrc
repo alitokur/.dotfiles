@@ -101,7 +101,7 @@ export EDITOR='nvim'
 # fi
 
 bindkey -v
-bindkey '^ ' autosuggest-accept
+bindkey '^F' autosuggest-accept
 # Compilation flags
 # export ARCHFLAGS="-arch x86_64"
 
@@ -123,6 +123,7 @@ source ~/.dotfiles/powerlevel10k/powerlevel10k.zsh-theme
 
 alias lc='colorls -lA --sd --dark'
 alias ls='colorls --sd --dark'
+
 
 
 export NVM_DIR="$HOME/.nvm"
