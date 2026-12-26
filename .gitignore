@@ -1,3 +1,9 @@
-.config/tmux/plugins/tpm/
 .config/tmux/plugins/
 
+# local junk
+*.log
+*.save
+*.backup
+*.bak*
+*.zwc
+.zshrc.local

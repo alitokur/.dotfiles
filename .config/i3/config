@@ -198,14 +198,14 @@ gaps outer 1
 for_window [class="^.*"] border pixel 0
 
 # set kitty as the default terminal
-bindsym $mod+Return exec /home/alitokur/.local/kitty.app/bin/kitty
+bindsym $mod+Return exec ~/.local/kitty.app/bin/kitty
 
 ##polybar
 # exec_always --no-startup-id $HOME/.config/polybar/launch.sh --material
 exec_always --no-startup-id $HOME/.config/polybar/launch.sh --forest
 
 # Set wallpaper
-exec_always --no-startup-id /home/alitokur/.config/i3/wallpaper.sh
+exec_always --no-startup-id ~/.config/i3/wallpaper.sh
 
 # Set keyboard layout
 exec_always --no-startup-id setxkbmap us

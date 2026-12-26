@@ -138,3 +138,6 @@ export PATH="$PATH:/opt/nvim/"
 [[ "$TERM" == "xterm-kitty" ]] && alias ssh="TERM=xterm-256color ssh"
 
 export PATH="/usr/local/bin:$PATH"
+
+# machine-specific / work stuff lives outside the repo
+[ -f ~/.zshrc.local ] && source ~/.zshrc.local
